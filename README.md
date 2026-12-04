@@ -19,6 +19,16 @@ title VARCHAR(100),
 start DATE,
 end DATE);
 
+### Structure of mysql database
+
+![Diagram](images/mysql-structure-nakyma.jpg)
+
+### content of mysql database
+
+![Diagram](images/mysql-nakyma.jpg)
+
+
+
 ## changes to be made to code before you implement to your website
 
 Copy connect_DB.example.php to connect_DB.php
@@ -54,6 +64,11 @@ To increase safety, the structure of the folder arranged, that the connect_DB.ph
 
 Source code taken from https://github.com/ikr0m/fullcalendar and changed.
 
+
+For correct git update, then in VS code, the directory is selected like this:
+
+
+![Diagram](images/VS_code_calendar_folder.jpg)
 
 
 Used http://fullcalendar.io/ fullcalendar javascript library.
