@@ -12,6 +12,7 @@
 
       var calendar = $('#calendar').fullCalendar({
         editable: true,
+        firstDay: 1,
         header: {
           left: 'prev,next today',
           center: 'title',
